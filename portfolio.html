@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaurya Pratap Singh • Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills, and contact information." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0e14; --card:#111525; --text:#e6e9f0; --muted:#a7acc4; --accent:#7c7cff; --accent-2:#5ef2c7;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    html,body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial; background:radial-gradient(1200px 600px at 10% -10%, #1a1f3b, transparent), var(--bg); color:var(--text)}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{max-width:1100px; margin:auto; padding:24px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .brand{font-weight:800; letter-spacing:.3px}
+    nav a{opacity:.85; margin-left:16px}
+    nav a:hover{opacity:1}
+
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:32px; align-items:center; margin-top:40px}
+    .badge{display:inline-flex; align-items:center; gap:8px; background:linear-gradient(135deg, rgba(124,124,255,.15), rgba(94,242,199,.15)); color:var(--accent-2); padding:8px 12px; border-radius:999px; font-weight:600}
+    h1{font-size:clamp(32px, 5vw, 56px); line-height:1.05; margin:16px 0}
+    .lead{color:var(--muted); font-size:18px}
+    .cta{display:flex; gap:12px; margin-top:20px}
+    .btn{padding:12px 16px; border-radius:14px; background:var(--accent); color:#0b0e14; font-weight:700}
+    .btn.secondary{background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.15)}
+
+    .card{
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(0,0,0,.35)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.1); border-radius:18px; padding:18px}
+    .avatar{aspect-ratio:1; border-radius:18px; background:linear-gradient(135deg, #2a2f6b, #1a1f3b); display:grid; place-items:center; font-size:48px; font-weight:800}
+
+    section{margin-top:64px}
+    .grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px}
+    .project h3{margin:8px 0}
+    .tags{display:flex; flex-wrap:wrap; gap:8px}
+    .tag{font-size:12px; padding:6px 10px; border-radius:999px; background:#1b2046; color:#cdd1ff}
+
+    .skills{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+    .skill{display:flex; align-items:center; justify-content:space-between}
+
+    footer{margin:80px 0 24px; display:flex; align-items:center; justify-content:space-between; color:var(--muted)}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .skills{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:520px){
+      nav{display:none}
+      .grid{grid-template-columns:1fr}
+    }
+      .profile-photo{width:220px;height:220px;object-fit:cover;border-radius:50%;display:block;margin:8px auto 0;filter:grayscale(20%);box-shadow:0 0 0 6px rgba(124,124,255,.15),0 20px 40px rgba(0,0,0,.45);transition:transform .3s ease, filter .3s ease, box-shadow .3s ease}
+    .profile-photo:hover{transform:translateY(-4px) scale(1.02);filter:grayscale(0%);box-shadow:0 0 0 8px rgba(124,124,255,.35),0 28px 60px rgba(0,0,0,.55)}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">ShauryaPratapSingh.</div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="badge">🚀 Open to opportunities</span>
+        <h1>Hi, I’m <span style="color:var(--accent)">Shaurya Pratap Singh</span>.<br/>I build fast, clean web apps.</h1>
+        <p class="lead">Front‑end / Full‑stack developer </p>
+        <div class="cta">
+          <a class="btn secondary" href="c:\Users\Lenovo\Downloads\jacks.resumd.pdf" target="_blank">Download Resume</a>
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="c:\Users\Lenovo\Desktop\munna.jpg" alt="Shaurya Pratap Singh" class="profile-photo" />
+        <p style="margin-top:12px; color:var(--muted)">Based in India • kshatriya</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card project">
+          <h3>Portfolio Website</h3>
+          <p class="lead">Responsive personal site with dark mode and animations.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+        </article>
+        <article class="card project">
+          <h3>Task Manager</h3>
+          <p class="lead">CRUD app with auth and cloud sync.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Node</span><span class="tag">MongoDB</span></div>
+        </article>
+        <article class="card project">
+          <h3>Game</h3>
+          <p class="lead">Fun browser game with score tracking.</p>
+          <div class="tags"><span class="tag">Canvas</span><span class="tag">JS</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card skills">
+        <div class="skill"><span>HTML</span><strong>90%</strong></div>
+        <div class="skill"><span>CSS</span><strong>85%</strong></div>
+        <div class="skill"><span>JavaScript</span><strong>80%</strong></div>
+        <div class="skill"><span>React</span><strong>75%</strong></div>
+      </div>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <div class="card">
+        <p class="lead">.</p>
+        <div style="width:100%; height:500px; margin:16px 0; border-radius:12px; overflow:hidden">
+          <iframe src="resume.pdf" style="width:100%; height:100%; border:none"></iframe>
+        </div>
+        <a class="btn" href=c:\Users\Lenovo\Downloads\jacks.resumd.pdfdownload>📄 Download Resume</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="lead">Email: <a href="mailto:shauryapratapsinghs195@gmail.com"></a>shauryapratapsinghs195@gmail.com</p>
+        <p class="lead">GitHub: <a href="https://github.com/shaurya0067" target="_blank">github.com/shaurya0067</a> • LinkedIn: <a href="https://www.linkedin.com/in/shaurya-pratap-singh-407778360" target="_blank">linkedin.com/in/shaurya-pratap-singh</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="y"></span> Shaurya Pratap Singh</span>
+      <span>Built with ♥</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
